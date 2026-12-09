@@ -1,0 +1,6 @@
+{
+  "versionCode": 129,
+  "versionName": "10.3",
+  "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-root-releases/main/vin-click.apk",
+  "notes": "Bản 10.3 (ROOT): tách kênh cập nhật riêng auto-click-root-releases. Chế độ Frida tôn trọng cách nhận — 'Đủ là nhận' chọn đơn đầu danh sách, 'Tốt nhất' chọn theo điểm."
+}
