@@ -1,6 +1,6 @@
 {
-  "versionCode": 137,
-  "versionName": "11.1",
+  "versionCode": 138,
+  "versionName": "11.2",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-root-releases/main/vin-click.apk",
-  "notes": "Bản 11.1 (ROOT): lịch sử săn đơn ghi chi tiết từng đơn trong JSON vừa về — đơn khớp kèm điểm, đơn bị loại kèm lý do, kể cả khi cả list không khớp."
+  "notes": "Bản 11.2 (ROOT): gom log get-order-list — một response chỉ một dòng HTTP (trước lặp 4-5 dòng do chuỗi interceptor), thêm chi tiết đơn trong lịch sử."
 }
