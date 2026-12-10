@@ -1,6 +1,6 @@
 {
-  "versionCode": 131,
-  "versionName": "10.5",
+  "versionCode": 132,
+  "versionName": "10.6",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-root-releases/main/vin-click.apk",
-  "notes": "Bản 10.5 (ROOT): xin quyền root đúng file su của Magisk, không nhớ lần từ chối, chờ hộp Cho phép rồi mới gắn Frida."
+  "notes": "Bản 10.6 (ROOT): Frida 16.7.19 gắn hook theo PID. Bản 17 không có Java nên script chết và bot rơi về bấm Load."
 }
