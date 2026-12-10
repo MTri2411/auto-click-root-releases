@@ -1,6 +1,6 @@
 {
-  "versionCode": 130,
-  "versionName": "10.4",
+  "versionCode": 131,
+  "versionName": "10.5",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-root-releases/main/vin-click.apk",
-  "notes": "Bản 10.4 (ROOT): bỏ lựa chọn cách nhận — luôn chọn đơn tốt nhất trong danh sách (điểm tiền/km cao nhất)."
+  "notes": "Bản 10.5 (ROOT): xin quyền root đúng file su của Magisk, không nhớ lần từ chối, chờ hộp Cho phép rồi mới gắn Frida."
 }
