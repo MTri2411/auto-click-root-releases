@@ -1,6 +1,6 @@
 {
-  "versionCode": 132,
-  "versionName": "10.6",
+  "versionCode": 133,
+  "versionName": "10.7",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-root-releases/main/vin-click.apk",
-  "notes": "Bản 10.6 (ROOT): Frida 16.7.19 gắn hook theo PID. Bản 17 không có Java nên script chết và bot rơi về bấm Load."
+  "notes": "Bản 10.7 (ROOT): một response chỉ nhận một lần, bóc orders nếu server bọc trong data. Bấm dừng không còn báo Socket closed."
 }
