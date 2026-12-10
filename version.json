@@ -1,6 +1,6 @@
 {
-  "versionCode": 133,
-  "versionName": "10.7",
+  "versionCode": 134,
+  "versionName": "10.8",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-root-releases/main/vin-click.apk",
-  "notes": "Bản 10.7 (ROOT): một response chỉ nhận một lần, bóc orders nếu server bọc trong data. Bấm dừng không còn báo Socket closed."
+  "notes": "Bản 10.8 (ROOT): tự bấm Đóng khi app tài xế hiện hộp 'Lỗi — đã có lỗi xảy ra' rồi tải lại săn tiếp, không coi là đơn bị chụp."
 }
