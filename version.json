@@ -1,6 +1,6 @@
 {
-  "versionCode": 136,
-  "versionName": "11.0",
+  "versionCode": 137,
+  "versionName": "11.1",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-root-releases/main/vin-click.apk",
-  "notes": "Bản 11.0 (ROOT): khi JSON báo cả danh sách không khớp lọc thì gõ Load lấy list mới ngay, không lướt kiểm từng thẻ như chế độ không-root."
+  "notes": "Bản 11.1 (ROOT): lịch sử săn đơn ghi chi tiết từng đơn trong JSON vừa về — đơn khớp kèm điểm, đơn bị loại kèm lý do, kể cả khi cả list không khớp."
 }
