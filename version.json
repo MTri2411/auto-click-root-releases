@@ -1,6 +1,6 @@
 {
-  "versionCode": 135,
-  "versionName": "10.9",
+  "versionCode": 136,
+  "versionName": "11.0",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-root-releases/main/vin-click.apk",
-  "notes": "Bản 10.9 (ROOT): hook ghi log mã HTTP của get-order-list để chẩn đoán khi server lỗi liên tiếp."
+  "notes": "Bản 11.0 (ROOT): khi JSON báo cả danh sách không khớp lọc thì gõ Load lấy list mới ngay, không lướt kiểm từng thẻ như chế độ không-root."
 }
