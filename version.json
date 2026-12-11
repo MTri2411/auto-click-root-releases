@@ -1,6 +1,6 @@
 {
-  "versionCode": 139,
-  "versionName": "11.3",
+  "versionCode": 140,
+  "versionName": "11.4",
   "apkUrl": "https://raw.githubusercontent.com/MTri2411/auto-click-root-releases/main/vin-click.apk",
-  "notes": "Bản 11.3 (ROOT): lớp chống phát hiện — bỏ TCP port trong process (LocalSocket ẩn), hook strstr giấu frida khỏi quét maps/thread, siết quyền file hook."
+  "notes": "Bản 11.4 (ROOT): bỏ hook strstr vì nó làm đứng app tài xế và cả máy. Không đọc màn hình trong lúc đang gắn Frida."
 }
